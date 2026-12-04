@@ -11,8 +11,8 @@
 
 </div>
 
-UAIBot brings together research and engineering for edge-native data and learning infrastructure in Physical AI.<br>
-UAIBot 聚焦面向 Physical AI 的端侧原生数据与学习基础设施研究及工程实践。
+UAI brings together research and engineering for edge-native data and learning infrastructure in Physical AI.<br>
+UAI 聚焦面向 Physical AI 的端侧原生数据与学习基础设施研究及工程实践。
 
 **Autonomy-First · Human-on-Demand · Edge-Selected Experience**<br>
 自主优先 · 按需人工介入 · 端侧经验筛选
@@ -60,15 +60,16 @@ UAIBot 聚焦面向 Physical AI 的端侧原生数据与学习基础设施研究
 </tr>
 </table>
 
-## One Architecture · One Learning Loop
+## Learning Loop · 持续学习闭环
 
+One architecture, one learning loop.<br>
 统一架构，持续学习闭环。
 
-**E-NRLL** is a core architecture for edge-native data and learning loops within UAIBot. RoboHub is one of its engineering implementations.<br>
-E-NRLL 是 UAIBot 数据与学习闭环基础设施的核心架构之一，RoboHub 是其已有工程实现载体之一。
+**E-NRLL** is a core architecture for edge-native data and learning loops within UAI. RoboHub is one of its engineering implementations.<br>
+E-NRLL 是 UAI 数据与学习闭环基础设施的核心架构之一，RoboHub 是其已有工程实现载体之一。
 
-**Edge-Selected Experience · Quality-Gated Data · Evidence-Gated Deployment**<br>
-端侧经验筛选 · 数据质量准入 · 基于证据的模型部署准入
+**Quality-Gated Data · Evidence-Gated Deployment**<br>
+数据质量准入 · 基于证据的模型部署准入
 
 `Discover` → `Capture` → `ZeroQC` → `Dataset` → `Train` → `Benchmark` → `Model Gate` → `Deploy` → `Feedback` ↺
 
