@@ -5,11 +5,6 @@
   <img alt="UAI" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/banner-light.svg" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaibot-dark.svg">
-  <img alt="UAIBot" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaibot-light.svg" width="164">
-</picture>
-
 <h3>From Edge Experience to Continuous Learning</h3>
 <p>从端侧经验到持续学习</p>
 <p>Physical AI · Embodied Intelligence · Autonomous Driving · AI Infrastructure</p>
@@ -28,7 +23,10 @@ UAIBot 聚焦面向 Physical AI 的端侧原生数据与学习基础设施研究
 <tr>
 <td width="50%" valign="top">
 
-<h2>UAIRobot</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaibot-dark.svg">
+  <img alt="UAIBot" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaibot-light.svg" width="164">
+</picture>
 
 **Edge-Native Robot Learning**<br>
 具身智能端侧原生学习闭环
