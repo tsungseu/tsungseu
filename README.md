@@ -5,28 +5,40 @@
   <img alt="UAI" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/banner-light.svg" width="100%">
 </picture>
 
-<h3>Data infrastructure for physical AI</h3>
-<p>物理 AI 的数据基础设施，让每一次失败都进入下一轮训练</p>
-
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaibot-dark.svg">
   <img alt="UAIBot" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaibot-light.svg" width="164">
 </picture>
 
-**Data loop for robots**<br>
-机器人数据闭环
+<h3>From Edge Experience to Continuous Learning</h3>
+<p>从端侧经验到持续学习</p>
+<p>Physical AI · Embodied Intelligence · Autonomous Driving · AI Infrastructure</p>
 
-- Teleoperation, robot logs and simulation<br>遥操作、真机日志与仿真数据
-- Time-aligned camera, joint and force signals<br>相机、关节与力信号时间对齐
-- Failure clips flow back into training<br>失败片段回流训练
+</div>
+
+UAIBot brings together research and engineering for edge-native data and learning infrastructure in Physical AI.<br>
+UAIBot 聚焦面向 Physical AI 的端侧原生数据与学习基础设施研究及工程实践。
+
+**Autonomy-First · Human-on-Demand · Edge-Selected Experience**<br>
+自主优先 · 按需人工介入 · 端侧经验筛选
+
+## Research Directions · 研究方向
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h2>UAIRobot</h2>
+
+**Edge-Native Robot Learning**<br>
+具身智能端侧原生学习闭环
+
+- Autonomous experience discovery and human-on-demand intervention<br>
+  自主经验发现与按需人工介入
+- Experience valuation, episode construction and ZeroQC<br>
+  经验价值评估、Episode 构建与质量准入
+- Imitation learning, real-world RL and continuous policy evolution<br>
+  模仿学习、真机强化学习与策略持续迭代
 
 </td>
 <td width="50%" valign="top">
@@ -36,35 +48,53 @@
   <img alt="UAIDriving" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaidriving-light.svg" width="256">
 </picture>
 
-**Data loop for autonomous driving**<br>
-智能驾驶数据闭环
+**Edge-Native Driving Data Loop**<br>
+智能驾驶端侧原生数据闭环
 
-- Fleet logs and simulation<br>车队日志与仿真数据
-- Time-aligned camera, LiDAR, radar and vehicle signals<br>相机、激光雷达、毫米波雷达与车辆信号时间对齐
-- Takeover events flow back into training<br>接管场景回流训练
+- Shadow-mode scenario discovery and long-tail scenario mining<br>
+  影子模式场景发现与长尾场景挖掘
+- Event-driven acquisition, edge quality gating and fleet-to-cloud pipelines<br>
+  事件驱动采集、端侧质量准入与车云数据管道
+- Data-centric training, end-to-end model evaluation and closed-loop optimization<br>
+  数据驱动训练、端到端模型评测与闭环优化
 
 </td>
 </tr>
 </table>
 
-## One loop · 一条闭环
+## One Architecture · One Learning Loop
 
-`Capture` → `Align` → `Label` → `Dataset` → `Train` → `Evaluate` → `Deploy` → `Feedback` ↺
+统一架构，持续学习闭环。
 
-| Stage · 阶段 | Output · 交出什么 |
+**E-NRLL** is a core architecture for edge-native data and learning loops within UAIBot. RoboHub is one of its engineering implementations.<br>
+E-NRLL 是 UAIBot 数据与学习闭环基础设施的核心架构之一，RoboHub 是其已有工程实现载体之一。
+
+**Edge-Selected Experience · Quality-Gated Data · Evidence-Gated Deployment**<br>
+端侧经验筛选 · 数据质量准入 · 基于证据的模型部署准入
+
+`Discover` → `Capture` → `ZeroQC` → `Dataset` → `Train` → `Benchmark` → `Model Gate` → `Deploy` → `Feedback` ↺
+
+| Stage · 阶段 | Output · 核心产出 |
 | --- | --- |
-| Capture 采集 | Raw episodes · 原始片段 |
-| Align 对齐 | Synchronized clips and gap report · 同步片段与缺失清单 |
-| Label 标注 | Reviewed labels · 复核后的标注 |
-| Dataset 建数据集 | Traceable dataset versions · 可追溯的数据集版本 |
-| Train 训练 | Candidate models · 候选模型 |
-| Evaluate 评测 | Evaluation report and release decision · 评测报告与放行结论 |
-| Deploy 部署 | Runtime logs · 线上运行日志 |
-| Feedback 回流 | Failures queued for review · 待复核的失败片段 |
+| Discover 经验发现 | High-value experience candidates · 高价值候选经验 |
+| Capture 触发式采集 | Raw episodes and sensor streams · 原始片段与传感器数据 |
+| ZeroQC 质量准入 | Synchronized, quality-gated episodes and QC reports · 时序同步、质量准入片段与质检报告 |
+| Dataset 数据集构建 | Traceable, versioned training datasets · 可追溯的版本化训练数据集 |
+| Train 模型训练 | Candidate models and training metrics · 候选模型与训练指标 |
+| Benchmark 基准评测 | Performance, robustness and runtime metrics · 性能、鲁棒性与运行指标 |
+| Model Gate 模型准入 | Evidence-based release decisions · 基于证据的模型放行决策 |
+| Deploy 模型部署 | Versioned deployments and runtime telemetry · 版本化部署与运行遥测 |
+| Feedback 经验回流 | Prioritized experience candidates for the next learning cycle · 面向下一轮学习的优先级候选经验 |
 
-## Get involved · 参与
+The loop describes the research and architecture direction; implementation and validation status vary by component.<br>
+以上为研究方向与目标架构，各组件的实现与验证状态以实际工程证据为准。
 
-Public repositories are on the way. Follow for updates.<br>
-公开仓库准备中，欢迎关注获取更新。
+## Open Source · 开源共建
+
+Building reusable infrastructure for Physical AI, from edge experience acquisition to continuous learning.<br>
+构建面向 Physical AI 的可复用基础设施，连接端侧经验获取与持续学习。
+
+Open-source releases are in preparation. Follow for updates and collaboration.<br>
+开源项目陆续筹备发布，欢迎关注与交流。
 
 <!-- 上线后补充：官网链接、文档链接、联系邮箱、仓库列表 -->
