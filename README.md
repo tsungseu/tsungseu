@@ -48,25 +48,7 @@
 </tr>
 </table>
 
-## Learning Loop
-
-**E-NRLL** is a core UAI architecture for edge-native data and learning loops. RoboHub is one of its engineering implementations.
-
-`Discover` → `Capture` → `ZeroQC` → `Dataset` → `Train` → `Benchmark` → `Model Gate` → `Deploy` → `Feedback` ↺
-
-| Stage | Output |
-| --- | --- |
-| Discover | High-value experience candidates |
-| Capture | Raw episodes and sensor streams |
-| ZeroQC | Synchronized, quality-gated episodes and QC reports |
-| Dataset | Traceable, versioned training datasets |
-| Train | Candidate models and training metrics |
-| Benchmark | Performance, robustness and runtime metrics |
-| Model Gate | Evidence-based release decisions |
-| Deploy | Versioned deployments and runtime telemetry |
-| Feedback | Prioritized experience candidates for the next learning cycle |
-
-*The loop describes the target architecture. Implementation and validation status varies by component.*
+*Implementation and validation status varies by component.*
 
 ## Open Source
 
