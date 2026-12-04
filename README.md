@@ -24,7 +24,7 @@
   <img alt="UAIBot" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaibot-light.svg" width="164">
 </picture>
 
-**Edge-Native Robot Learning**
+**Edge-Native Robot Learning Loop (E-NRLL)**
 
 - Autonomous experience discovery with on-demand human intervention
 - Experience valuation, episode construction and ZeroQC quality gating
