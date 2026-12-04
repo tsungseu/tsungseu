@@ -11,8 +11,8 @@
 
 </div>
 
-UAI brings together research and engineering for edge-native data and learning infrastructure in Physical AI.<br>
-UAI 聚焦面向 Physical AI 的端侧原生数据与学习基础设施研究及工程实践。
+**UAI** is a unified research and engineering initiative for edge-native data and learning infrastructure in Physical AI, with two research directions: **UAIBot** (embodied intelligence) and **UAIDriving** (autonomous driving).<br>
+**UAI** 是面向 Physical AI 的统一技术体系，聚焦端侧原生数据与学习基础设施，下设 **UAIBot**（具身智能）与 **UAIDriving**（智能驾驶）两大研究方向。
 
 **Autonomy-First · Human-on-Demand · Edge-Selected Experience**<br>
 自主优先 · 按需人工介入 · 端侧经验筛选
