@@ -9,7 +9,9 @@
 
 </div>
 
-**UAI** is a research and engineering initiative building edge-native data and learning infrastructure for Physical AI. It has two research directions: **UAIBot** for embodied intelligence and **UAIDriving** for autonomous driving.
+**UAI (Unified Autonomy Infrastructure)** is a research and engineering initiative for edge-native data and learning infrastructure in Physical AI, with two research directions: **UAIBot** (embodied intelligence) and **UAIDriving** (autonomous driving).
+
+**Shared architecture:** **UAI-EGLL** (Edge-Native General-Purpose Learning Loop) connects experience discovery, quality-gated data, learning and evidence-gated deployment.
 
 **Principles:** autonomy first · human on demand · edge-selected experience · quality-gated data · evidence-gated deployment
 
@@ -38,7 +40,7 @@
   <img alt="UAIDriving" src="https://raw.githubusercontent.com/tsungseu/tsungseu/main/assets/uaidriving-light.svg" width="256">
 </picture>
 
-**Edge-Native Driving Data Loop**
+**Edge-Native Driving Learning Loop (E-NDLL)**
 
 - Shadow-mode scenario discovery and long-tail scenario mining
 - Event-driven acquisition, edge quality gating and fleet-to-cloud pipelines
@@ -52,4 +54,7 @@
 
 ## Open Source
 
-We aim to build reusable infrastructure for Physical AI, from edge experience acquisition to continuous learning. Open-source releases are in preparation.
+**[UAI Scaling Plugins](https://github.com/tsungseu/uai-scaling-plugins)** — Agent skills and plugins for engineering and data workflows across UAIBot and UAIDriving.
+
+- **[Loop Engineering](https://github.com/tsungseu/uai-scaling-plugins/blob/main/plugins/loop-engineering/README.md) 0.8.1** — Codex plugin for evidence-based planning, implementation, review and handoff.
+- **[Scaling Me](https://github.com/tsungseu/uai-scaling-plugins/blob/main/skills/scaling-me/SKILL.md) 0.1.0** — Standalone skill and Python CLI for offline camera and LiDAR pre-annotation, verification and MCAP review.
