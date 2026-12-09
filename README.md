@@ -56,5 +56,5 @@
 
 **[UAI Scaling Plugins](https://github.com/tsungseu/uai-scaling-plugins)** — Agent skills and plugins for engineering and data workflows across UAIBot and UAIDriving.
 
-- **[Loop Engineering](https://github.com/tsungseu/uai-scaling-plugins/blob/main/plugins/loop-engineering/README.md) 0.8.1** — Codex plugin for evidence-based planning, implementation, review and handoff.
-- **[Scaling Me](https://github.com/tsungseu/uai-scaling-plugins/blob/main/skills/scaling-me/SKILL.md) 0.1.0** — Standalone skill and Python CLI for offline camera and LiDAR pre-annotation, verification and MCAP review.
+- **[Loop Engineering](https://github.com/tsungseu/uai-scaling-plugins/blob/main/plugins/loop-engineering/README.md)** — Codex plugin for evidence-based planning, implementation, review and handoff.
+- **[Scaling Me](https://github.com/tsungseu/uai-scaling-plugins/blob/main/skills/scaling-me/SKILL.md)** — Standalone skill and Python CLI for offline camera and LiDAR pre-annotation, verification and MCAP review.
