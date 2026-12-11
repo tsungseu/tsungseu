@@ -9,6 +9,8 @@
 
 </div>
 
+Hi, I'm **Ian (Tsung) Hsu**, a senior researcher in autonomous driving and robotics. I build safe, scalable Physical AI and founded UAI.
+
 **UAI (Unified Autonomy Infrastructure)** is a research and engineering initiative for edge-native data and learning infrastructure in Physical AI, with two research directions: **UAIBot** (embodied intelligence) and **UAIDriving** (autonomous driving).
 
 **Shared architecture:** **UAI-EGLL** (Edge-Native General-Purpose Learning Loop) connects experience discovery, quality-gated data, learning and evidence-gated deployment.
